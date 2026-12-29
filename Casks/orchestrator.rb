@@ -2,8 +2,8 @@
 # reads the newest release of kbarendrecht/orchestrator and the `.sha256` asset
 # published beside the dmg. Edit them by hand only to roll a bad bump back.
 cask "orchestrator" do
-  version "2026.12.6"
-  sha256 "0850494f00f5f84537573ca5e0b433b664d42c7a72b3dfe87d0913dc1a119793"
+  version "2026.12.7"
+  sha256 "8268622fd41f577cdc9180bcd617cbee6f447ed631fe0b95a39ec7bf98987955"
 
   url "https://github.com/kbarendrecht/orchestrator/releases/download/v#{version}/Orchestrator_#{version}_aarch64.dmg"
   name "Orchestrator"
