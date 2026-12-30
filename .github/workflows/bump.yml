@@ -89,7 +89,7 @@ jobs:
   verify:
     needs: bump
     if: needs.bump.outputs.changed == '1'
-    runs-on: macos-14
+    runs-on: macos-26
     # Read only: this job installs what it audits, and nothing here writes.
     permissions:
       contents: read
